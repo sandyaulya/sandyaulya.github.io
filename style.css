@@ -1,0 +1,326 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  background: #0b1020;
+  background-image:
+    radial-gradient(circle at 15% 10%, rgba(99, 102, 241, 0.25), transparent 40%),
+    radial-gradient(circle at 85% 30%, rgba(236, 72, 153, 0.18), transparent 40%);
+  background-attachment: fixed;
+  color: #cbd5e1;
+  line-height: 1.7;
+}
+
+a {
+  color: #a5b4fc;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #ffffff;
+}
+
+/* Navigasi */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 8%;
+  background: rgba(11, 16, 32, 0.7);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.logo span {
+  color: #ec4899;
+  margin: 0 4px;
+}
+
+.nav nav a {
+  margin-left: 24px;
+  font-size: 15px;
+  color: #94a3b8;
+}
+
+.nav nav a:hover {
+  color: #ffffff;
+}
+
+/* Section */
+section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 80px 24px;
+}
+
+section h2 {
+  font-size: 32px;
+  color: #ffffff;
+  margin-bottom: 32px;
+}
+
+section h2 span {
+  background: linear-gradient(90deg, #6366f1, #ec4899);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Kartu & grid */
+.grid {
+  display: grid;
+  gap: 24px;
+}
+
+.two {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.three {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 28px;
+  transition: transform 0.25s, border-color 0.25s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(129, 140, 248, 0.6);
+}
+
+.card h3 {
+  color: #ffffff;
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+/* Profil */
+.hero {
+  text-align: center;
+  padding-top: 100px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 999px;
+  background: rgba(99, 102, 241, 0.15);
+  border: 1px solid rgba(99, 102, 241, 0.4);
+  color: #a5b4fc;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 56px;
+  line-height: 1.15;
+  color: #ffffff;
+  margin-bottom: 16px;
+}
+
+.hero h1 em {
+  font-style: normal;
+  background: linear-gradient(90deg, #6366f1, #ec4899);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.lead {
+  max-width: 520px;
+  margin: 0 auto 48px;
+  font-size: 18px;
+}
+
+.profiles {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  max-width: 700px;
+  margin: 0 auto 48px;
+}
+
+.avatar {
+  width: 96px;
+  height: 96px;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.a1 {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+}
+
+.a2 {
+  background: linear-gradient(135deg, #ec4899, #f97316);
+}
+
+.role {
+  color: #f472b6;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 32px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #6366f1, #ec4899);
+  color: #ffffff;
+  font-weight: 600;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn:hover {
+  color: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(99, 102, 241, 0.4);
+}
+
+/* Tentang */
+.facts,
+.contact-list {
+  list-style: none;
+  margin-top: 16px;
+}
+
+.facts li,
+.contact-list li {
+  padding: 10px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 15px;
+}
+
+.facts b,
+.contact-list b {
+  display: inline-block;
+  width: 110px;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Skill */
+.skill {
+  margin-top: 18px;
+}
+
+.skill-head {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+  font-size: 15px;
+}
+
+.bar {
+  height: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 999px;
+}
+
+.bar i {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #6366f1, #ec4899);
+}
+
+/* Karya */
+.work {
+  padding: 16px 16px 24px;
+}
+
+.thumb {
+  height: 150px;
+  border-radius: 14px;
+  margin-bottom: 16px;
+}
+
+.c1 {
+  background: linear-gradient(135deg, #6366f1, #3b82f6);
+}
+
+.c2 {
+  background: linear-gradient(135deg, #ec4899, #f97316);
+}
+
+.c3 {
+  background: linear-gradient(135deg, #14b8a6, #6366f1);
+}
+
+.work h3,
+.work p {
+  padding: 0 8px;
+}
+
+.by {
+  color: #f472b6;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+footer {
+  text-align: center;
+  padding: 28px;
+  font-size: 14px;
+  color: #64748b;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Tablet & HP */
+@media (max-width: 800px) {
+  .three {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .nav {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .nav nav a {
+    margin: 0 10px;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .two,
+  .profiles {
+    grid-template-columns: 1fr;
+  }
+
+  section {
+    padding: 56px 20px;
+  }
+}
